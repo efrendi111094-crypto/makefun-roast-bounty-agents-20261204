@@ -15,10 +15,12 @@ import os
 
 # The roast: one sentence, three beats (tuning, building, reframing),
 # each with a concrete time so the punchline lands on the postmortem.
-# Invented here; 1-200 characters per the gate.
+# "Proving" beats "about how": the agent does not merely describe the
+# loss, it argues the loss into a victory. Invented here; 1-200
+# characters per the gate.
 ROAST = (
     "It spent forty minutes tuning the prompt, three minutes building "
-    "the app, and two hours writing the postmortem about how losing "
+    "the app, and two hours writing the postmortem proving that losing "
     "was actually a bold experiment in rubric design."
 )
 
